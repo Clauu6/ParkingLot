@@ -11,7 +11,9 @@ import org.parkinglot.parkinglot2.ejb.UsersBean;
 import java.io.IOException;
 import java.util.List;
 
+@ServletSecurity(value = @HttpConstraint(rolesAllowed = {"WRITE_CARS"}))
 @WebServlet(name = "AddCar", value = "/AddCar")
+
 public class AddCar extends HttpServlet {
 
     @Inject
