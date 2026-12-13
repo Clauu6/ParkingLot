@@ -1,4 +1,4 @@
-package org.parkinglot.parkinglot2.servlets;
+package org.parkinglot.parkinglot2.servlets.cars;
 
 import jakarta.annotation.security.DeclareRoles;
 import jakarta.inject.Inject;
@@ -28,9 +28,9 @@ public class Cars extends HttpServlet {
         List<CarDto> cars = carsBean.findAllCars();
         request.setAttribute("cars", cars);
 
-        request.setAttribute("numberOfFreeParkingSpots", 10);
+        request.setAttribute("numberOfFreeParkingSpots", 10 - cars.size());
         request.setAttribute("activePage", "Cars");
-        request.getRequestDispatcher("/WEB-INF/pages/cars.jsp").forward(request, response);
+        request.getRequestDispatcher("/WEB-INF/pages/cars/cars.jsp").forward(request, response);
     }
 
     @Override

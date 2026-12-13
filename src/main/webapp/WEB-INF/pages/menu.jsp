@@ -9,7 +9,7 @@
           <a href="${pageContext.request.contextPath}/" class="nav-link ${activePage eq 'Home' ? 'active' : 'text-white'}">Parking Lot</a>
         </li>
         <li class="nav-item">
-          <a href="${pageContext.request.contextPath}/About" class="nav-link ${activePage eq 'About' ? 'active' : 'text-white'}">About</a>
+          <a href="${pageContext.request.contextPath}/about.jsp" class="nav-link ${activePage eq 'About' ? 'active' : 'text-white'}">About</a>
         </li>
         <li class="nav-item">
            <c:if test="${pageContext.request.isUserInRole('READ_CARS')}">

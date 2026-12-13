@@ -1,4 +1,4 @@
-package org.parkinglot.parkinglot2.servlets;
+package org.parkinglot.parkinglot2.servlets.cars;
 
 import jakarta.inject.Inject;
 import jakarta.servlet.*;
@@ -26,7 +26,7 @@ public class AddCar extends HttpServlet {
     protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
         List<UserDto> users = usersBean.findAllUsers();
         request.setAttribute("users", users);
-        request.getRequestDispatcher("/WEB-INF/pages/addCar.jsp").forward(request, response);
+        request.getRequestDispatcher("/WEB-INF/pages/cars/addCar.jsp").forward(request, response);
 
     }
 
